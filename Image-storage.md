@@ -1,4 +1,6 @@
-This is storage for images in README in repository.
+This is rather an image storage for README in repository.
+
+![AnimatableVolumeComponent_Logo](https://github.com/cji3bp62000/AnimatableVolumeComponent/assets/34641639/7867ddcd-bafb-4426-a4cd-89d1fb42d75f)
 
 ![Wizard_1](https://github.com/cji3bp62000/AnimatableVolumeComponent/assets/34641639/699e7d41-a663-4f15-9bb3-a057b898438d)
 ![Wizard_2](https://github.com/cji3bp62000/AnimatableVolumeComponent/assets/34641639/71206bca-377d-475f-a860-0e03f1ad12bb)
